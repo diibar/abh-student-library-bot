@@ -1,0 +1,8 @@
+name = "abh-student-library-bot"
+main = "worker.js"
+compatibility_date = "2026-12-14"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "abh-student-library"
+database_id = "REPLACE_WITH_YOUR_D1_UUID"
